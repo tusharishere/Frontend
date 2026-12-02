@@ -1,10 +1,127 @@
 <html>
     <head>
+        <title>Inline CSS</title>
         <style>
-
+            .main{
+                width: 1000px;
+                height: 540px;
+                background-color: red;
+            }
+            .row1{
+                width: 1000px;
+                height: 100px;
+                font-size: 30px;
+                color: red;
+                background-color: yellow;
+                text-align: center;
+                font-weight: bold;
+                text-transform: capitalize;
+            }
+            .row2{
+                width: 1000px; 
+                height: 40px;
+                background-color: yellowgreen;
+                display: flex;
+                text-align: center;
+            }
+            .row2c1{
+                width: 200px;
+                height: 40px;
+                background-color: pink;
+                text-align: center;
+            }
+            .row2c2{
+                width: 200px;
+                height: 40px;
+                background-color:violet;
+                text-align: center;
+            }
+            .row2c3{
+                width: 200px;
+                height: 40px;
+                background-color:crimson;
+                text-align: center;
+            }
+            .row2c4{
+                width: 200px;
+                height: 40px;
+                background-color:darkkhaki;
+                text-align: center;
+            }
+            .row2c5{
+                width: 200px;
+                height: 40px;
+                background-color:seagreen;
+                text-align: center;
+            }
+            .row3{
+                width: 1000px;
+                height: 200px;
+                background-color: burlywood;
+                display: flex;
+            }
+            .row3Left{
+                width: 250px; 
+                height: 200px;
+                background-color: lightblue;
+                text-align: center;
+                font-style: italic;
+            }
+            .row2LeftR1{
+                width: 250px;
+                height: 40px;
+                background-color: seagreen;
+            }
+            .row2LeftR2{
+                width: 250px;
+                height: 40px;
+                background-color:beige;
+            }
+            .row2LeftR3{
+                width: 250px;
+                height: 40px;
+                background-color:tomato;
+            }
+            .row2LeftR4{
+                width: 250px;
+                height: 40px;
+                background-color:skyblue;
+            }
+            .row2LeftR5{
+                width: 250px;
+                height: 40px;
+                background-color:limegreen;
+            }
+            .row3Right{
+                width: 750px;
+                height: 200px;
+                background-color: lightcyan;
+            }
         </style>
     </head>
     <body>
+        <div class="main">
+            <div class="row1">Welcom to ws</div>
+            <div class="row2">
+                <div class="row2c1">Home</div>
+                <div class="row2c2">About</div>
+                <div class="row2c3">Course</div>
+                <div class="row2c4">Gallary</div>
+                <div class="row2c5">Contact Us</div>
+            </div>
+            <div class="row3">
+                <div class="row3Left">
+                    <div class="row2LeftR1">Home</div>
+                    <div class="row2LeftR2">About</div>
+                    <div class="row2LeftR3">Course</div>
+                    <div class="row2LeftR4">Gallary</div>
+                    <div class="row2LeftR5">Contact Us</div>
+                </div>
+                <div class="row3Right">
+                    <img src="image\beautiful-natural-landscape-with-rainbow.jpg" width="750" height="200">
+                </div>                
+            </div>
+        </div>
         
     </body>
 </html>
